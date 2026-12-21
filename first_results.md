@@ -21,10 +21,23 @@ Jz_list = [0, 0.01, 0.2]
 W = 5
 L = 10
 max_weight = 1e-6 # as in paper
-# extract chi_max at each time step, plot log chi_max as a function of time --> saturates
 T = J * 500
 dt = 0.05
 N = int(T/dt)
+
+![alt text](image-5.png)
+
+N_rand = 3
+J = 1
+Jz_list = [0, 0.01, 0.2]
+W = 5
+L = 6
+max_weight = 1e-6 # as in paper
+T = J * 200
+dt = 0.05
+N = int(T/dt)
+
+with initial state random, not Neel --> try to get away the peak at low times (doesn't work here though)
 
 ### Entanglement entropy for different eta in random field
 ![alt text](image-1.png)
