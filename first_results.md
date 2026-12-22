@@ -39,6 +39,47 @@ N = int(T/dt)
 
 with initial state random, not Neel --> try to get away the peak at low times (doesn't work here though)
 
+![alt text](image-6.png)
+
+initial state random, not Neel.
+
+N_rand = 10
+J = 1
+Jz_list = [0, 0.2]
+W = 5
+L = 6
+max_weight = 1e-6 # as in paper
+T = J * 200
+dt = 0.05
+N = int(T/dt)
+
+![alt text](image-7.png)
+
+initial state random, not Neel.
+
+N_rand = 5
+J = 1
+Jz_list = [0, 0.01,  0.2]
+W = 5
+L = 6
+max_weight = 1e-6 # as in paper
+T = J * 1000
+dt = 0.05
+N = int(T/dt)
+
+![alt text](image-8.png)
+
+L, eta, n_real = 10, 5., 100             chain length, field strength eta/J_perp, number of field realisations
+
+Jz_list = [0, 0.01, 0.2]
+field_type = 'random'                   'random' (h_i in [-eta, eta]) or 'aubry' (eta cos(2 pi alpha i + phi))
+
+dt, T = 0.05, 1000                       constant time step, final time (T = 1000 reaches the range of the paper)
+
+max_weight = 1e-6  
+
+initial is a Neel state
+
 ### Entanglement entropy for different eta in random field
 ![alt text](image-1.png)
 
