@@ -94,6 +94,18 @@ max_weight = 1e-6
 
 That's too little field realizations to be compared to the other graph. Also, time would need to be larger.
 
+### Staggered magnetization after certain time, averaged, in function of disorder strength for different J_z
+
+![alt text](image-10.png)
+
+L, n_real = 10, 30
+Jz_list = np.linspace(0, 5, 5)
+eta_list = np.linspace(0, 8, 5)
+window = (20, 40)                        m_s is averaged over this time interval (units 1/J_perp) and over the fields
+field_type = 'random'                    or 'aubry'
+dt = 0.05
+max_weight = 1e-6
+
 ## Audry Andre field
 ### Entanglement entropy for different Jz in Audry Andre field
 
