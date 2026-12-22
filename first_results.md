@@ -83,6 +83,17 @@ initial is a Neel state
 ### Entanglement entropy for different eta in random field
 ![alt text](image-1.png)
 
+![alt text](image-9.png)
+
+L, n_real = 10, 20
+eta_list = [0., 0.1, 2., 8.]
+Jz_pair = [0, 0.1]
+field_type = 'random'
+dt, T = 0.05, 100
+max_weight = 1e-6
+
+That's too little field realizations to be compared to the other graph. Also, time would need to be larger.
+
 ## Audry Andre field
 ### Entanglement entropy for different Jz in Audry Andre field
 
