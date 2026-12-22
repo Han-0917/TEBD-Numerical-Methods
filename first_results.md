@@ -106,6 +106,20 @@ field_type = 'random'                    or 'aubry'
 dt = 0.05
 max_weight = 1e-6
 
+### Phase diagram for eta/J_perp and J_z/J_perp
+
+![alt text](image-11.png)
+
+L, n_real = 10, 30
+n_eta, n_Jz = 5, 5                      # grid size
+eta_max, Jz_max = 8., 5.
+window = (20, 40)
+field_type = 'random'
+dt = 0.05
+max_weight = 1e-6
+
+
+
 ## Audry Andre field
 ### Entanglement entropy for different Jz in Audry Andre field
 
