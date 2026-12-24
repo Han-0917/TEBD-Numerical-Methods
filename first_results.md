@@ -116,6 +116,16 @@ field_type = 'random'                    or 'aubry'
 dt = 0.05
 max_weight = 1e-6
 
+![alt text](image-14.png)
+
+L, n_real = 10, 50
+Jz_list = np.array([0.0, 1.0, 5.0, 8.0])
+eta_list = np.linspace(0, 9, 25)
+window = (20, 40)                        m_s is averaged over this time interval (units 1/J_perp) and over the fields
+field_type = 'random'                    or 'aubry'
+dt = 0.05
+max_weight = 1e-6
+
 
 
 ### Phase diagram for eta/J_perp and J_z/J_perp
