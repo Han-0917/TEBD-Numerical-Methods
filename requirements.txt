@@ -1,0 +1,7 @@
+# Python 3.12
+numpy
+scipy
+matplotlib
+joblib
+physics-tenpy  # only for the cross-check in 1_benchmarks.ipynb
+jupyter
